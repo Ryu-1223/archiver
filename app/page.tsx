@@ -2,13 +2,7 @@ const projects = [
   { title: 'Basketball Record', description: 'バスケットボールの記録を、気軽に残して振り返るためのサイト。', category: '記録', year: '2024', url: 'https://basketball-record.vercel.app', tone: 'ink' },
   { title: '専用単語帳', description: '自分だけの単語を登録して覚えるための単語帳。', category: 'ツール', year: '2026', url: 'https://senyo-tangocho.vercel.app', tone: 'sand' },
   { title: '家族の詐欺チェック', description: '怪しいメール・SMSの文面を貼り付けると、詐欺の可能性と確認手順を案内するチェッカー。', category: 'ツール', year: '2026', url: 'https://family-scam-check.vercel.app', tone: 'clay' },
-  { title: 'おまかせガチャポータル', description: '各チェーン店のおまかせガチャをまとめた入口。', category: 'ガチャ', year: '2026', url: 'https://omakase-gacha-portal.vercel.app', tone: 'blue' },
-  { title: '丸亀製麺おまかせガチャ', description: '丸亀製麺のメニューからランダムに組み合わせを提案するガチャ。', category: 'ガチャ', year: '2026', url: 'https://marugame-gacha-sable.vercel.app', tone: 'ink' },
-  { title: '日高屋おまかせガチャ', description: '予算内で日高屋のメニューの組み合わせをランダムに提案するガチャ。', category: 'ガチャ', year: '2026', url: 'https://hidakaya-gacha.vercel.app', tone: 'sand' },
-  { title: 'サイゼリヤおまかせガチャ', description: 'サイゼリヤのメニューからランダムに組み合わせを提案するガチャ。', category: 'ガチャ', year: '2026', url: 'https://saizeriya-gacha-five.vercel.app', tone: 'clay' },
-  { title: '串カツ田中おまかせガチャ', description: '串カツ田中のメニューからランダムに組み合わせを提案するガチャ。', category: 'ガチャ', year: '2026', url: 'https://kushikatsu-tanaka-gacha.vercel.app', tone: 'blue' },
-  { title: 'ココスおまかせガチャ', description: 'ココスのメニューからランダムに組み合わせを提案するガチャ。', category: 'ガチャ', year: '2026', url: 'https://cocos-gacha.vercel.app', tone: 'ink' },
-  { title: 'CoCo壱番屋おまかせガチャ', description: 'CoCo壱番屋のメニューからランダムに組み合わせを提案するガチャ。', category: 'ガチャ', year: '2026', url: 'https://cocoichi-gacha.vercel.app', tone: 'sand' },
+  { title: 'おまかせガチャポータル', description: '丸亀製麺・日高屋・サイゼリヤ・串カツ田中・ココス・CoCo壱番屋のおまかせガチャへの入口。', category: 'ガチャ', year: '2026', url: 'https://omakase-gacha-portal.vercel.app', tone: 'blue' },
 ]
 
 function ArrowIcon() {
