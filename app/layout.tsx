@@ -6,8 +6,8 @@ import './globals.css'
 const notoSansJP = Noto_Sans_JP({ subsets: ['latin'], variable: '--font-japanese', display: 'swap' })
 
 export const metadata: Metadata = {
-  title: 'madoromi — 個人的なインターネットの記録',
-  description: 'AIと一緒につくった、関連性のない小さなウェブサイトたち。',
+  title: 'madoromi',
+  description: 'AIと一緒につくったウェブサイトの一覧です。',
   generator: 'v0.app',
   icons: {
     icon: [
