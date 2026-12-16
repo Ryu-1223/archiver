@@ -155,40 +155,25 @@
 
 @layer base {
   * { @apply border-border outline-ring/50; }
-  html { scroll-behavior: smooth; }
-  body { margin: 0; background: #f1ede4; color: #172a45; font-family: var(--font-japanese), Arial, 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif; }
+  body { margin: 0; background: #fff; color: #1f2328; font-family: var(--font-japanese), 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif; line-height: 1.6; }
   a { color: inherit; text-decoration: none; }
 }
 
-:root { --navy: #172a45; --cream: #f1ede4; --line: rgba(23, 42, 69, .18); --muted: #697486; }
-.site-header { align-items: center; display: flex; justify-content: space-between; margin: 0 auto; max-width: 1180px; padding: 28px 5vw; }
-.brand { align-items: center; display: inline-flex; font-size: 15px; font-weight: 700; gap: 9px; letter-spacing: .02em; }
-.brand-mark { align-items: center; border: 1px solid var(--navy); border-radius: 50%; display: inline-flex; font-family: Georgia, serif; font-size: 14px; height: 25px; justify-content: center; width: 25px; }
-.site-header nav { display: flex; font-size: 12px; gap: 27px; letter-spacing: .05em; }
-.site-header nav a, footer a, .text-link { transition: opacity .2s ease; }
-.site-header nav a:hover, footer a:hover, .text-link:hover { opacity: .55; }
-.hero { border-bottom: 1px solid var(--line); margin: 0 auto; max-width: 1180px; padding: clamp(95px, 15vw, 175px) 5vw 72px; }
-.eyebrow { color: var(--muted); font-size: 11px; letter-spacing: .1em; margin: 0; text-transform: uppercase; }
-.eyebrow span { margin: 0 7px; }
-.hero h1 { font-size: clamp(40px, 7vw, 78px); font-weight: 400; letter-spacing: -.07em; line-height: 1.22; margin: 25px 0 70px; }
-em { font-family: var(--font-japanese), Georgia, 'Yu Mincho', serif; font-style: italic; font-weight: 400; letter-spacing: -.08em; }
-.hero-bottom { align-items: flex-end; display: flex; justify-content: space-between; }
-.hero-bottom p, .about-copy { color: var(--muted); font-size: 14px; line-height: 1.9; margin: 0; }
-.text-link { border-bottom: 1px solid var(--navy); font-size: 12px; padding-bottom: 7px; }
-.arrow-icon { font-size: 18px; line-height: 0; margin-left: 15px; }
-.projects-section, .about-section { margin: 0 auto; max-width: 1180px; padding: 105px 5vw; }
-.section-heading { align-items: end; display: flex; gap: 22px; margin-bottom: 35px; }
-.section-heading h2 { font-size: 23px; font-weight: 400; letter-spacing: -.05em; margin: 0; }
-.project-count { color: var(--muted); font-size: 11px; margin-left: auto; }
-.project-list { border-top: 1px solid var(--line); }
-.project-card { align-items: center; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 55px 1fr 145px 24px; gap: 22px; min-height: 145px; transition: background .25s ease, padding .25s ease; }
-.project-card:hover { background: rgba(255,255,255,.28); padding: 0 20px; }
-.project-number, .project-meta { color: var(--muted); font-size: 11px; }
-.project-copy h3 { font-size: 20px; font-weight: 400; letter-spacing: -.05em; margin: 0 0 8px; }
-.project-copy p { color: var(--muted); font-size: 12px; margin: 0; }
-.project-meta { display: flex; flex-direction: column; gap: 7px; line-height: 1; }
-.project-card.ink .project-number { color: #405c79; } .project-card.sand .project-number { color: #a67d5d; } .project-card.clay .project-number { color: #9a7772; } .project-card.blue .project-number { color: #59778d; }
-.about-section { border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr 2fr; gap: 40px; padding-bottom: 135px; }
-.about-section h2 { font-size: clamp(30px, 4vw, 48px); font-weight: 400; letter-spacing: -.07em; line-height: 1.35; margin: 0 0 35px; }
-footer { border-top: 1px solid var(--line); color: var(--muted); display: flex; font-size: 10px; justify-content: space-between; letter-spacing: .04em; margin: 0 auto; max-width: 1180px; padding: 24px 5vw 35px; }
-@media (max-width: 600px) { .hero { padding-top: 95px; } .hero h1 { margin-bottom: 55px; } .hero-bottom { align-items: flex-start; flex-direction: column; gap: 28px; } .section-heading { align-items: flex-start; flex-direction: column; gap: 10px; } .project-card { grid-template-columns: 35px 1fr 22px; gap: 10px; min-height: 130px; } .project-meta { display: none; } .project-copy h3 { font-size: 18px; } .project-copy p { line-height: 1.6; } .project-card:hover { padding: 0 10px; } .about-section { display: block; } .about-section > div { margin-top: 45px; } footer { flex-wrap: wrap; gap: 15px; } footer span:nth-child(2) { display: none; } }
+/* ページ全体：中央寄せの1カラム */
+.page { margin: 0 auto; max-width: 720px; padding: 48px 20px; }
+
+/* 見出し */
+.page-header { margin-bottom: 32px; }
+.page-header h1 { font-size: 28px; font-weight: 700; margin: 0 0 4px; }
+.page-header p { color: #59636e; font-size: 15px; margin: 0; }
+
+/* サイト一覧 */
+.site-list { display: flex; flex-direction: column; gap: 12px; list-style: none; margin: 0; padding: 0; }
+.site-card { border: 1px solid #d1d9e0; border-radius: 8px; display: block; padding: 16px 20px; transition: border-color .15s, background .15s; }
+.site-card:hover, .site-card:focus-visible { background: #f6f8fa; border-color: #0969da; }
+.site-card h2 { color: #0969da; font-size: 18px; font-weight: 700; margin: 0 0 4px; }
+.site-card p { font-size: 15px; margin: 0 0 6px; }
+.site-url { color: #59636e; font-size: 13px; word-break: break-all; }
+
+/* フッター */
+.page-footer { color: #59636e; font-size: 13px; margin-top: 40px; }
