@@ -2,6 +2,7 @@
 const projects = [
   { title: 'Basketball Record', description: 'バスケットボールの記録を、気軽に残して振り返るためのサイト。', url: 'https://basketball-record.vercel.app' },
   { title: '専用単語帳', description: '自分だけの単語を登録して覚えるための単語帳。', url: 'https://senyo-tangocho.vercel.app' },
+  { title: 'マイ単語帳（英単語）', description: '高校・大学受験向けの英単語を、スワイプ式のカードで覚える自分専用の単語帳。スマホにアプリとして追加できる。', url: 'https://words-repository.vercel.app' },
   { title: '家族の詐欺チェック', description: '怪しいメール・SMSの文面を貼り付けると、詐欺の可能性と確認手順を案内するチェッカー。', url: 'https://family-scam-check.vercel.app' },
   { title: 'おまかせガチャポータル', description: '丸亀製麺・日高屋・サイゼリヤ・串カツ田中・ココス・CoCo壱番屋のおまかせガチャへの入口。', url: 'https://omakase-gacha-portal.vercel.app' },
 ]
